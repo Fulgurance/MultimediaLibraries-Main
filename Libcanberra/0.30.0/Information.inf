@@ -16,39 +16,34 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Alsa-Lib>=1.2.5-r1
     kernelDependencies:
 
     name: Gstreamer
     description: Enable gstreamer support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Gstreamer>=1.18.4
     kernelDependencies:
 
     name: Gtk3
     description: Enable gtk+3 support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Gtk>=3.0.0 ~ <4.0.0
     kernelDependencies:
 
     name: Gtk2
     description: Enable gtk+2 support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Gtk>=2.0.0 ~ <3.0.0
     kernelDependencies:
 
     name: Pulseaudio
     description: Enable pulseaudio support
-    active: false
     dependencies:
         @MultimediaSoftwares-Main:Pulseaudio>=15.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

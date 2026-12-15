@@ -16,25 +16,22 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Brotli
     description: Enable brotli support
-    active: false
     dependencies:
         @BaseLibraries-Main:Brotli>=1.0.9
     kernelDependencies:
 
     name: Curl
     description: Enable curl support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Curl>=8.2.1
     kernelDependencies:
 
     name: Inih
     description: Enable inih support
-    active: false
     dependencies:
         @Utilities-Main:Inih>=57.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

@@ -18,18 +18,16 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Fontconfig
     description: Enable fontconfig support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Fontconfig>=2.14.2
     kernelDependencies:
 
     name: Harfbuzz
     description: Enable harfbuzz support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Harfbuzz>=10.1.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

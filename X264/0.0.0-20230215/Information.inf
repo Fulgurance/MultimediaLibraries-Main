@@ -16,11 +16,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Nasm
     description: Enable nasm support
-    active: false
     dependencies:
         @ProgrammingTools-Main:Nasm>=2.16.1
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
