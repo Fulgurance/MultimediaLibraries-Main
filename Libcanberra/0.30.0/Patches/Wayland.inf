@@ -1,0 +1,18 @@
+ID
+    Wayland
+AUTHOR
+    Michael Meeks <michael.meeks@suse.com>
+DATE
+    2020-09-21
+TITLE
+    gtk: Don't assume all GdkDisplays are GdkX11Displays: broadway/wayland
+DESCRIPTION
+    Fix a bug crashing some applications in Wayland desktops.
+UPSTREAMSTATUS
+    Accepted
+CHECKSUM
+    810e9d26096178d64039bf7faa3d6ac470c686694a5d681b2975f6ae5f0780c4bde71ed46966bdf4678df8fde8cb7f04a4d42a3036b34c94f113c1e91c3e62f5
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,14 @@
+ID
+    CmakePolicy
+TITLE
+    Cmake Policy
+DESCRIPTION
+    Changes source/CMakeLists.txt.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    a5ca95f1a47c1999d566fba078922a49afad364f2c5845d08c13e2f45249a4eceed8170e483773c734fa898464257382fc4946d9390007d0592dcf050c5ba0bd
+ORDER
+    10
+STRIPLEVEL
+    1

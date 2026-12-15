@@ -1,0 +1,14 @@
+ID
+    Gcc15
+TITLE
+    Gcc15
+DESCRIPTION
+    Changes src/ALAC/alac_decoder.c, src/ALAC/alac_encoder.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    3655ae44a1013c301699822b797ceda13db123afa71c1ae91594ecae8050f750a6cbdd8bbfcaecee160ba8474bfa5264dfc4777825b3d511ca14c1565b96501e
+ORDER
+    10
+STRIPLEVEL
+    1

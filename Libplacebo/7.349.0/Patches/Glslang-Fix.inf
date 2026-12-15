@@ -1,0 +1,14 @@
+ID
+    Glslang-Fix
+TITLE
+    Glslang Fix
+DESCRIPTION
+    Changes src/glsl/meson.build.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    14b0b03c66d7867414c33eec24b6276db0143f745c3875c08f2a72f013a686aefa58b1b17a78141a08d72ea63ffd53710ef2733b1d9ca9384d39c3da38364bbe
+ORDER
+    10
+STRIPLEVEL
+    1
