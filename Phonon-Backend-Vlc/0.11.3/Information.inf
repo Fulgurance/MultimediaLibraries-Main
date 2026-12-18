@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/libraries/phonon-vlc
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @MultimediaLibraries-Main:Phonon>=4.11.1
         @MultimediaSoftwares-Main:Vlc>=3.0.16
 KERNELDEPENDENCIES

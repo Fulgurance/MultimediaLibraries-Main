@@ -17,13 +17,13 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/libvorbis-1.3.7")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/libvorbis-1.3.7")
 
         copyFile(   "#{buildDirectoryPath}doc/Vorbis*",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/doc/libvorbis-1.3.7")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/libvorbis-1.3.7")
     end
 
 end
