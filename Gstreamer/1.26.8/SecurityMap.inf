@@ -130,3 +130,23 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/libexec/gstreamer-1.0/gst-hotdoc-plugins-scanner
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/libexec/gstreamer-1.0/gst-plugins-doc-cache-generator
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
