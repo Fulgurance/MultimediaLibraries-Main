@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://0pointer.net/lennart/projects/libcanberra/
 DEPENDENCIES
-        @MultimediaLibraries-Main:Libvorbis>=1.3.7
+    @MultimediaLibraries-Main:Libvorbis>=1.3.7
 OPTIONS
     name: Alsa-Lib
     description: Enable alsa-lib support

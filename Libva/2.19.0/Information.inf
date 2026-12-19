@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/intel/libva
 DEPENDENCIES
-        @GraphicsLibraries-Main:Libdrm>=2.4.115
+    @GraphicsLibraries-Main:Libdrm>=2.4.115
 OPTIONS
     name: Mesa
     description: Enable mesa support

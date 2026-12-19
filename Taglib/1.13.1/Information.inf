@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://taglib.github.io
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2

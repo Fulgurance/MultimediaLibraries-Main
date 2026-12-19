@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://bitbucket.org/multicoreware/x265_git/
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2
 OPTIONS
     name: Nasm
     description: Enable nasm support

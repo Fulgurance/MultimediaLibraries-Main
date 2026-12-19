@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://github.com/mltframework/mlt
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-        @MultimediaLibraries-Main:Frei0r>=2.3.3
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @MultimediaLibraries-Main:Frei0r>=2.3.3

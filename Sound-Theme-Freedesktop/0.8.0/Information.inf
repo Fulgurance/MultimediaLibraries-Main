@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://gitlab.freedesktop.org/xdg/xdg-sound-theme
 DEPENDENCIES
-        @Utilities-Main:Intltool>=0.51.0
+    @Utilities-Main:Intltool>=0.51.0

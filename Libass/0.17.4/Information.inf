@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://github.com/libass/libass
 DEPENDENCIES
-        @GraphicsLibraries-Main:FreeType>=2.13.3
-        @GraphicsLibraries-Main:Fribidi>=1.0.16
-        @ProgrammingTools-Main:Nasm>=2.16.3
+    @GraphicsLibraries-Main:FreeType>=2.13.3
+    @GraphicsLibraries-Main:Fribidi>=1.0.16
+    @ProgrammingTools-Main:Nasm>=2.16.3
 OPTIONS
     name: Fontconfig
     description: Enable fontconfig support

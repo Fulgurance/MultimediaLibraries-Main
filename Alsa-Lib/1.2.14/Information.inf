@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://www.alsa-project.org/wiki/Main_Page
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+    @SystemBase-Main:SystemBase>=0.2.0(Pass2)
 KERNELDEPENDENCIES
     CONFIG_SOUND
     CONFIG_SND

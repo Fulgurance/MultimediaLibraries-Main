@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://www.xiph.org/downloads/
 DEPENDENCIES
-        @MultimediaLibraries-Main:Libogg>=1.3.5
+    @MultimediaLibraries-Main:Libogg>=1.3.5

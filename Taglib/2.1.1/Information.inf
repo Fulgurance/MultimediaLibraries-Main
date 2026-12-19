@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://taglib.github.io
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @BaseLibraries-Main:Utfcpp>=4.0.6
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @BaseLibraries-Main:Utfcpp>=4.0.6
