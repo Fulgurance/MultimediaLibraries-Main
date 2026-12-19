@@ -21,8 +21,3 @@ OPTIONS
     active: true
     dependencies:
         @Utilities-Main:Elogind>=252.9.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -7,25 +7,18 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Implementation for VA-API (Video Acceleration API) 
+    Implementation for VA-API (Video Acceleration API)
 WEBSITE
     https://github.com/intel/libva
 DEPENDENCIES
         @GraphicsLibraries-Main:Libdrm>=2.4.115
-KERNELDEPENDENCIES
 OPTIONS
     name: Mesa
     description: Enable mesa support
     dependencies:
         @GraphicsLibraries-Main:Mesa>=23.1.6
-    kernelDependencies:
 
     name: Wayland
     description: Enable wayland support
     dependencies:
         @GraphicsLibraries-Main:Wayland>=1.22.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -7,13 +7,8 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Intel® Video Processing Library API, dispatcher, and examples 
+    Intel® Video Processing Library API, dispatcher, and examples
 WEBSITE
     https://github.com/intel/libvpl
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

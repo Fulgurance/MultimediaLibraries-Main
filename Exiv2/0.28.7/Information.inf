@@ -7,31 +7,23 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Image metadata library and tools 
+    Image metadata library and tools
 WEBSITE
     https://github.com/Exiv2/exiv2
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
 OPTIONS
     name: Brotli
     description: Enable brotli support
     dependencies:
         @BaseLibraries-Main:Brotli>=1.0.9
-    kernelDependencies:
 
     name: Curl
     description: Enable curl support
     dependencies:
         @NetworkingLibraries-Main:Curl>=8.2.1
-    kernelDependencies:
 
     name: Inih
     description: Enable inih support
     dependencies:
         @Utilities-Main:Inih>=57.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

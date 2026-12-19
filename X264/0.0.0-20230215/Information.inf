@@ -12,14 +12,8 @@ WEBSITE
     https://www.videolan.org/developers/x264.html
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
         @ProgrammingTools-Main:Nasm>=2.16.1
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

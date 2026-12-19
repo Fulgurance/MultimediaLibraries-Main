@@ -14,8 +14,3 @@ DEPENDENCIES
         @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
         @BaseLibraries-Main:Glad2>=2.0.0
         @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

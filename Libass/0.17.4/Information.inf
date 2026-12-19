@@ -14,20 +14,13 @@ DEPENDENCIES
         @GraphicsLibraries-Main:FreeType>=2.13.3
         @GraphicsLibraries-Main:Fribidi>=1.0.16
         @ProgrammingTools-Main:Nasm>=2.16.3
-KERNELDEPENDENCIES
 OPTIONS
     name: Fontconfig
     description: Enable fontconfig support
     dependencies:
         @GraphicsLibraries-Main:Fontconfig>=2.14.2
-    kernelDependencies:
 
     name: Harfbuzz
     description: Enable harfbuzz support
     dependencies:
         @GraphicsLibraries-Main:Harfbuzz>=10.1.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
