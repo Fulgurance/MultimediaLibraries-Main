@@ -11,7 +11,8 @@ class Target < ISM::Software
 
         configureSource(arguments:  "--prefix=/usr  \
                                     --enable-shared \
-                                    --disable-static",
+                                    --disable-static \
+                                    --as=#{option("Nasm") ? "nasm" : "yasm"}",
                         path:       buildDirectoryPath)
     end
 
