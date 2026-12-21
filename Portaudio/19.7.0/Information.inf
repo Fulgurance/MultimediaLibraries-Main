@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Portaudio
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Cross-platform, open-source C language library for real-time audio input and output
+    Streams audio between applications and sound devices through a portable interface.
 WEBSITE
     https://github.com/PortAudio/portaudio
 DEPENDENCIES

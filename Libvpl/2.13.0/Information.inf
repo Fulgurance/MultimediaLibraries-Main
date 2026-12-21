@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Libvpl
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Intel® Video Processing Library API, dispatcher, and examples
+    Dispatches video processing and codec operations to compatible Intel media runtimes.
 WEBSITE
     https://github.com/intel/libvpl
 DEPENDENCIES

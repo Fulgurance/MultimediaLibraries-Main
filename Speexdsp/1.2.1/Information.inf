@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Speexdsp
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    SpeexDSP is a patent-free, Open Source/Free Software DSP library.
+    Processes speech signals with echo cancellation, noise suppression and resampling.
 WEBSITE
     https://www.speex.org
 DEPENDENCIES

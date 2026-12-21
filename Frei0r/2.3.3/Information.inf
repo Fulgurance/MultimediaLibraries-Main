@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Frei0r
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Collection of free and open source video effects plugins.
+    Defines a common plugin interface for applying video filters and mixing effects.
 WEBSITE
     https://github.com/dyne/frei0r
 DEPENDENCIES

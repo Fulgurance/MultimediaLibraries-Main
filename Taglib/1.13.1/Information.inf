@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Taglib
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library for reading and editing the meta-data of several popular audio formats
+    Reads and edits titles, artist names and other metadata in digital audio files.
 WEBSITE
     https://taglib.github.io
 DEPENDENCIES

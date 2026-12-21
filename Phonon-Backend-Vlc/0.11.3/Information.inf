@@ -1,5 +1,3 @@
-PORT
-    MultimediaLibraries-Main
 NAME
     Phonon-Backend-Vlc
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    VLC backend for the Phonon multimedia library
+    Connects the Phonon multimedia framework to VLC for audio and video playback.
 WEBSITE
     https://invent.kde.org/libraries/phonon-vlc
 DEPENDENCIES
