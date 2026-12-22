@@ -3,24 +3,24 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr  \
+        runConfigureCommand(arguments:  "--prefix=/usr  \
                                     --disable-gtk   \
                                     --disable-gtk3  \
                                     --disable-oss",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "docdir=/usr/share/doc/libcanberra-0.30 DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "docdir=/usr/share/doc/libcanberra-0.30 DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

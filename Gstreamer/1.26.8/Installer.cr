@@ -14,28 +14,28 @@ class Target < ISM::Software
                                     --prefix=/usr                                                               \
                                     --buildtype=release                                                         \
                                     --wrap-mode=nodownload                                                      \
-                                    -Dbase=#{option("Base") ? "enabled" : "disabled"}                           \
-                                    -Dgood=#{option("Good") ? "enabled" : "disabled"}                           \
-                                    -Dbad=#{option("Bad") ? "enabled" : "disabled"}                             \
-                                    -Dugly=#{option("Ugly") ? "enabled" : "disabled"}                           \
-                                    -Dintrospection=#{option("Gobject-Introspection") ? "enabled" : "disabled"} \
+                                    -Dbase=#{option(name: "Base") ? "enabled" : "disabled"}                           \
+                                    -Dgood=#{option(name: "Good") ? "enabled" : "disabled"}                           \
+                                    -Dbad=#{option(name: "Bad") ? "enabled" : "disabled"}                             \
+                                    -Dugly=#{option(name: "Ugly") ? "enabled" : "disabled"}                           \
+                                    -Dintrospection=#{option(name: "Gobject-Introspection") ? "enabled" : "disabled"} \
                                     -Dtests=disabled                                                            \
                                     -Dgpl=enabled",
-                        path:       mainWorkDirectoryPath)
+                        path:       sourcePath)
     end
 
     def build
         super
 
-        runNinjaCommand(path: buildDirectoryPath)
+        runNinjaCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
         runNinjaCommand(arguments:      "install",
-                        path:           buildDirectoryPath,
-                        environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}"})
+                        path:           buildPath,
+                        environment:    {"DESTDIR" => "#{stagedPath}"})
     end
 
 end

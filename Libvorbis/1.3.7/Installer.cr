@@ -3,27 +3,27 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr  \
+        runConfigureCommand(arguments:  "--prefix=/usr  \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/libvorbis-1.3.7")
+        createDirectory(path: "#{stagedPath}usr/share/doc/libvorbis-1.3.7")
 
-        copyFile(   "#{buildDirectoryPath}doc/Vorbis*",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/doc/libvorbis-1.3.7")
+        copyFile(   path: "#{buildPath}doc/Vorbis*",
+                    targetPath: "#{stagedPath}usr/share/doc/libvorbis-1.3.7")
     end
 
 end
