@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/intel/libva
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Libdrm>=2.4.115
 OPTIONS
     name: Mesa
