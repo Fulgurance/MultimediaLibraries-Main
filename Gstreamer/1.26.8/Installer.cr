@@ -8,12 +8,11 @@ class Target < ISM::Software
     def configure
         super
 
-        runMesonCommand(arguments:  "setup                                                                      \
+        runMesonCommand(arguments:  "setup --wrap-mode=nofallback                                                                      \
                                     --reconfigure                                                               \
                                     #{@buildDirectoryNames["MainBuild"]}                                        \
                                     --prefix=/usr                                                               \
-                                    --buildtype=release                                                         \
-                                    --wrap-mode=nodownload                                                      \
+                                    --buildtype=release                                                         \ \
                                     -Dbase=#{option(name: "Base") ? "enabled" : "disabled"}                           \
                                     -Dgood=#{option(name: "Good") ? "enabled" : "disabled"}                           \
                                     -Dbad=#{option(name: "Bad") ? "enabled" : "disabled"}                             \

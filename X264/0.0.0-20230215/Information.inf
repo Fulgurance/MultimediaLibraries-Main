@@ -15,3 +15,13 @@ OPTIONS
     description: Enable nasm support
     dependencies:
         @ProgrammingTools-Main:Nasm>=2.16.1
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-shared {{enable-asm|--disable-asm}} --disable-cli
+    phases: Configure

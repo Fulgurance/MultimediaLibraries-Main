@@ -27,3 +27,13 @@ OPTIONGROUPS
     options:
         Nasm
         Yasm
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-shared --disable-static --as={{nasm|yasm}}
+    phases: Configure

@@ -22,3 +22,13 @@ OPTIONS
     description: Enable harfbuzz support
     dependencies:
         @GraphicsLibraries-Main:Harfbuzz>=10.1.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static
+    phases: Configure

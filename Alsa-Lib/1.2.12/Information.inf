@@ -19,3 +19,9 @@ OPTIONS
     active: true
     dependencies:
         @Utilities-Main:Elogind>=252.9.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure

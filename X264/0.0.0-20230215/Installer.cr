@@ -8,11 +8,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr                                      \
-                                    --enable-shared                                     \
-                                    #{option(name: "Nasm") ? "enable-asm" : "--disable-asm"}  \
-                                    --disable-cli",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr                                      \
+                                 --enable-shared                                     \
+                                 #{option(name: "Nasm") ? "enable-asm" : "--disable-asm"}  \
+                                 --disable-cli",
+                     path: buildPath)
     end
 
     def build

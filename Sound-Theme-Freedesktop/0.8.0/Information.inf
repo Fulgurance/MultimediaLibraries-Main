@@ -10,3 +10,13 @@ WEBSITE
     https://gitlab.freedesktop.org/xdg/xdg-sound-theme
 DEPENDENCIES
     @Utilities-Main:Intltool>=0.51.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

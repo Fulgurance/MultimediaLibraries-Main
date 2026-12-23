@@ -35,3 +35,13 @@ OPTIONS
     description: Enable pulseaudio support
     dependencies:
         @MultimediaSoftwares-Main:Pulseaudio>=15.0.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-gtk --disable-gtk3 --disable-oss
+    phases: Configure

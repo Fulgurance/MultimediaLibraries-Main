@@ -9,11 +9,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr  \
-                                    --enable-shared \
-                                    --disable-static \
-                                    --as=#{option(name: "Nasm") ? "nasm" : "yasm"}",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr  \
+                                 --enable-shared \
+                                 --disable-static \
+                                 --as=#{option(name: "Nasm") ? "nasm" : "yasm"}",
+                     path: buildPath)
     end
 
     def build
