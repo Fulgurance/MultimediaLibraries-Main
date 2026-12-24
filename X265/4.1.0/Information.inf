@@ -14,4 +14,4 @@ OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01

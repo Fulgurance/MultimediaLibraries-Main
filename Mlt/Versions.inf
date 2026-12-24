@@ -1,0 +1,7 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: Main
+    releases:
+        7.30.0
+        7.34.1

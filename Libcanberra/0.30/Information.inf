@@ -1,7 +1,7 @@
 NAME
     Libcanberra
 VERSION
-    0.30.0
+    0.30
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -24,12 +24,12 @@ OPTIONS
     name: Gtk3
     description: Enable gtk+3 support
     dependencies:
-        @GraphicsLibraries-Main:Gtk>=3.0.0 ~ <4.0.0
+        @GraphicsLibraries-Main:Gtk[3]>=3.0.0
 
     name: Gtk2
     description: Enable gtk+2 support
     dependencies:
-        @GraphicsLibraries-Main:Gtk>=2.0.0 ~ <3.0.0
+        @GraphicsLibraries-Main:Gtk[2]>=2.0.0
 
     name: Pulseaudio
     description: Enable pulseaudio support

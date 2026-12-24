@@ -9,12 +9,12 @@ DESCRIPTION
 WEBSITE
     https://www.webmproject.org/code/
 DEPENDENCIES
-    @Utilities-Main:Which>=2.21.0
+    @Utilities-Main:Which>=2.21
 OPTIONS
     name: Nasm
     description: Use NASM as the assembler
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01
 
     name: Yasm
     description: Use Yasm as the assembler

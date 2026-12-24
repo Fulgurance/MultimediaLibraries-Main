@@ -12,7 +12,7 @@ DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.21.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=5.85.0
     @BaseLibraries-Main:Glib>=2.68.4
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0(Xcb)
+    @QtLibraries-Main:Qtbase[6]>=6.0.0(Xcb)
     @QtLibraries-Main:Qt5compat>=6.0.0 ~ <7.0.0
 OPTIONS
     name: Pulseaudio

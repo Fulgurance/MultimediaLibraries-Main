@@ -1,7 +1,7 @@
 NAME
     X264
 VERSION
-    0.0.0-20230215
+    20230215
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -14,7 +14,7 @@ OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
