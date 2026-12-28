@@ -12,12 +12,17 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass2)
 BUILDDEPENDENCIES
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SOUND
+
     CONFIG_SND
 OPTIONS
     name: Elogind
