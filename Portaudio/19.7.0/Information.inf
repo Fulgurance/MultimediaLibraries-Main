@@ -8,5 +8,10 @@ DESCRIPTION
     Streams audio between applications and sound devices through a portable interface.
 WEBSITE
     https://github.com/PortAudio/portaudio
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

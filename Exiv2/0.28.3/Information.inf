@@ -8,20 +8,31 @@ DESCRIPTION
     Reads and edits Exif, IPTC and XMP metadata embedded in photographs and image files.
 WEBSITE
     https://github.com/Exiv2/exiv2
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Brotli
     description: Enable brotli support
     dependencies:
+        @BaseLibraries-Main:Brotli>=1.0.9
+    buildDependencies:
         @BaseLibraries-Main:Brotli>=1.0.9
 
     name: Curl
     description: Enable curl support
     dependencies:
         @NetworkingLibraries-Main:Curl>=8.2.1
+    buildDependencies:
+        @NetworkingLibraries-Main:Curl>=8.2.1
 
     name: Inih
     description: Enable inih support
     dependencies:
+        @Utilities-Main:Inih>=57.0.0
+    buildDependencies:
         @Utilities-Main:Inih>=57.0.0

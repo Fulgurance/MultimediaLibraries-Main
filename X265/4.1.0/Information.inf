@@ -8,10 +8,17 @@ DESCRIPTION
     Encodes video in the H.265 format for efficient storage and high-resolution streaming.
 WEBSITE
     https://bitbucket.org/multicoreware/x265_git/
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
+        @ProgrammingTools-Main:Nasm>=2.16.01
+    buildDependencies:
         @ProgrammingTools-Main:Nasm>=2.16.01

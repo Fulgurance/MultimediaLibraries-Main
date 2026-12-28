@@ -8,5 +8,10 @@ DESCRIPTION
     Defines a common plugin interface for applying video filters and mixing effects.
 WEBSITE
     https://github.com/dyne/frei0r
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

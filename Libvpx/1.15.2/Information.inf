@@ -10,15 +10,26 @@ WEBSITE
     https://www.webmproject.org/code/
 DEPENDENCIES
     @Utilities-Main:Which>=2.21
+BUILDDEPENDENCIES
+    @Utilities-Main:Which>=2.21
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Nasm
     description: Use NASM as the assembler
     dependencies:
         @ProgrammingTools-Main:Nasm>=2.16.01
+    buildDependencies:
+        @ProgrammingTools-Main:Nasm>=2.16.01
 
     name: Yasm
     description: Use Yasm as the assembler
     dependencies:
+        @ProgrammingTools-Main:Yasm>=1.3.0
+    buildDependencies:
         @ProgrammingTools-Main:Yasm>=1.3.0
 OPTIONGROUPS
     name: Assembler

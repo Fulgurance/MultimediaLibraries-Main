@@ -10,6 +10,12 @@ WEBSITE
     https://www.alsa-project.org/wiki/Main_Page
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass2)
+BUILDDEPENDENCIES
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SOUND
     CONFIG_SND
@@ -18,6 +24,8 @@ OPTIONS
     description: Enable elogind support
     active: true
     dependencies:
+        @Utilities-Main:Elogind>=252.9.0
+    buildDependencies:
         @Utilities-Main:Elogind>=252.9.0
 ALLOWEDLOCALTOOLS
     name: Configure

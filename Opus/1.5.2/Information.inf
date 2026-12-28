@@ -8,5 +8,8 @@ DESCRIPTION
     Compresses speech and music for interactive calls, streaming and recorded audio.
 WEBSITE
     https://opus-codec.org/
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja

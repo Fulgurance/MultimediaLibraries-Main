@@ -9,15 +9,24 @@ DESCRIPTION
 WEBSITE
     https://github.com/intel/libva
 DEPENDENCIES
+    @GraphicsLibraries-Main:Libdrm>=2.4.115
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @GraphicsLibraries-Main:Libdrm>=2.4.115
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Mesa
     description: Enable mesa support
     dependencies:
         @GraphicsLibraries-Main:Mesa>=23.1.6
+    buildDependencies:
+        @GraphicsLibraries-Main:Mesa>=23.1.6
 
     name: Wayland
     description: Enable wayland support
     dependencies:
+        @GraphicsLibraries-Main:Wayland>=1.22.0
+    buildDependencies:
         @GraphicsLibraries-Main:Wayland>=1.22.0

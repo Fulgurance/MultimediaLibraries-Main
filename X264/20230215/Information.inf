@@ -10,10 +10,19 @@ WEBSITE
     https://www.videolan.org/developers/x264.html
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
+        @ProgrammingTools-Main:Nasm>=2.16.01
+    buildDependencies:
         @ProgrammingTools-Main:Nasm>=2.16.01
 ALLOWEDLOCALTOOLS
     name: Configure

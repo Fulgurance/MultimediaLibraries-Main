@@ -9,7 +9,14 @@ DESCRIPTION
 WEBSITE
     https://code.videolan.org/videolan/libplacebo
 DEPENDENCIES
+    @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
+    @ProgrammingTools-Main:Glad2>=2.0.0
+    @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
     @MultimediaSoftwares-Main:Ffmpeg>=7.1.0
     @ProgrammingTools-Main:Glad2>=2.0.0
     @GraphicsLibraries-Main:Vulkan-Loader>=1.4.307
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
