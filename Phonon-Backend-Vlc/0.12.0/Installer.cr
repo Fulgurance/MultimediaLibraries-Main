@@ -1,17 +1,12 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr    \
                                     -DCMAKE_BUILD_TYPE=Release      \
                                     -DPHONON_BUILD_QT5=OFF          \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

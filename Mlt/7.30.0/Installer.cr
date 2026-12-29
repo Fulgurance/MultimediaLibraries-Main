@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                     -DMOD_QT=OFF                    \
                                     -DMOD_QT6=ON                    \
                                     -W no-dev                       \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

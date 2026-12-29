@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -17,7 +12,7 @@ class Target < ISM::Software
                                     -DEXIV2_ENABLE_BROTLI=#{option(name: "Brotli") ? "yes" : "no"}    \
                                     -DEXIV2_BUILD_SAMPLES=no                                    \
                                     -G \"Unix Makefiles\"                                       \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

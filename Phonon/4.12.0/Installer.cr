@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -12,7 +7,7 @@ class Target < ISM::Software
                                     -DCMAKE_BUILD_TYPE=Release      \
                                     -DPHONON_BUILD_QT5=OFF          \
                                     -DPHONON_BUILD_QT6=ON           \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

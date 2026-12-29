@@ -1,11 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        @buildDirectoryNames["MainBuild"] = "source"
-        super
-    end
-
     def configure
         super
 
@@ -15,20 +9,20 @@ class Target < ISM::Software
                                     -DBUILD_TESTING=OFF                 \
                                     -DENABLE_LIBNUMA=OFF                \
                                     -W no-dev",
-                        path:       buildPath)
+                        path:       "#{inSourceBuildPath}/source")
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: "#{inSourceBuildPath}/source")
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       "#{inSourceBuildPath}/source")
     end
 
 end

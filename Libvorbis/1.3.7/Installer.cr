@@ -6,24 +6,24 @@ class Target < ISM::Software
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr  \
                                  --disable-static",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}usr/share/doc/libvorbis-1.3.7")
 
-        copyFile(   path: "#{buildPath}doc/Vorbis*",
+        copyFile(   path: "#{inSourceBuildPath}/doc/Vorbis*",
                     targetPath: "#{stagedPath}usr/share/doc/libvorbis-1.3.7")
     end
 
