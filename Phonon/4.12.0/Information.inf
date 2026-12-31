@@ -31,3 +31,5 @@ OPTIONS
         @MultimediaSoftwares-Main:Pulseaudio>=15.0.0(Glib)
     buildDependencies:
         @MultimediaSoftwares-Main:Pulseaudio>=15.0.0(Glib)
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

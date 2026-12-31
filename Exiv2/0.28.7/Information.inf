@@ -36,3 +36,5 @@ OPTIONS
         @Utilities-Main:Inih>=57.0.0
     buildDependencies:
         @Utilities-Main:Inih>=57.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

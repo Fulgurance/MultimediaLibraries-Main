@@ -22,3 +22,5 @@ OPTIONS
         @ProgrammingTools-Main:Nasm>=2.16.01
     buildDependencies:
         @ProgrammingTools-Main:Nasm>=2.16.01
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
